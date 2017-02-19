@@ -12,3 +12,6 @@ To get a detailed overview about this project have a look at the following wiki 
 - [Timeseries Core-Library](https://github.com/br4sk4/NevSuite-Backend-Microservices/wiki/Timeseries-Core-Library)
   
 ***
+  
+# # NevSuite-Screenshot
+![NevSuite](https://github.com/br4sk4/NevSuite-Backend-Microservices/blob/master/assets/NevSuite.png)
