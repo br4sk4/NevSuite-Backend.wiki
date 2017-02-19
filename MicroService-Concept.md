@@ -2,6 +2,8 @@
   
 # # Maven-Build-Pipeline
   
+The following image shows the result of the Maven-Reactor-Summary after running the build-pipeline, described in the GettingStarted-section of the repository, including the execution of unittests in _timeseries-core-lib_ and _timeseries-domain-ejb_.  
+  
 ![BuildPipeline - Summary](https://github.com/br4sk4/NevSuite-Backend-Microservices/blob/master/assets/BuildPipeline.png)
   
 ***
