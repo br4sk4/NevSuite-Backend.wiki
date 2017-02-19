@@ -25,6 +25,13 @@ This unit-test-class should give an introduction to the core-features and usage 
   
 ## # Code-Snippet (TimeseriesTest.java)
 ```java
+private class DTO {
+
+	Timeseries<ValueStatusPair<Double, byte[]>> t1;
+	Timeseries<ValueStatusPair<Double, byte[]>> t2;
+	
+}
+
 private DTO initTest(
 		Instant timestampFrom,
 		Instant timestampTo,
