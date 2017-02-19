@@ -17,6 +17,6 @@ This unit-test-class should give an introduction to the core-features and usage 
 ***
   
 ## Timeseries Test Results
-![TimeseriesTestResults](https://github.com/br4sk4/NevSuite-Backend-Microservices/blob/master/assets/TimeseriesTestResults.png.png)
+![TimeseriesTestResults](https://github.com/br4sk4/NevSuite-Backend-Microservices/blob/master/.assets/TimeseriesTestResults.png)
   
 ***
