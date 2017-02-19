@@ -1,6 +1,6 @@
 ***
 
-# # Introduction
+## # Introduction
   
 To get an entry point into the _timeseries-core-lib_ have a look at the following link to the TimeseriesTest-Class.
 This unit-test-class should give an introduction to the core-features and usage of the library.  
