@@ -52,4 +52,6 @@ Used frameworks/libraries are:
 ## # WebService
 
 RESTful-Webservice using JAX-RS und JAXB APIs.  
-The Webservice is the interface between the backend and on the other side the frontend or external software-systems. Via the REST-interface actions in the backend-domain can be triggered, getting the parameters to the DomainService by DataTransferObjects.
+The Webservice is the interface between the backend and on the other side the frontend or external software-systems. Via the REST-interface actions in the backend-domain can be triggered, getting the parameters to the DomainService by DataTransferObjects.  
+
+***
