@@ -1,16 +1,32 @@
-# Project-Description
-
 This project covers a complete Maven build-pipeline for a microservice-achitecture, providing a simple framework for building a J2EE-Domain, inspired by the concepts of Domain-Driven-Design and Test-Driven-Development, and in extension a microservice for the management of timeseries-data, demonstrating my idea of modern backend development.
 
 ***
 
-## # Microservices-Structure
-|-+ timeseries  
---|-+ timeseries-bundle => packages the .jar-, .ejb- and .war-files of the microservice in a single deployable .ear-file  
---|-+ timeseries-core-lib => a raw java-library, containing the business logic  
---|-+ timeseries-domain-api => declares the API of the component for usage in the webservice or other microsevices  
---|-+ timeseries-domain-ejb => contains the J2EE-Domain, providing repositories, services, etc. under usage of the core-lib  
---|-+ timeseries-webservice => declares the API for the web-frontend and other external software-systems
+# # Microservices-Structure
+|-+ Timeseries  
+--|-+ timeseries-bundle  
+--|-+ timeseries-core-lib  
+--|-+ timeseries-domain-api  
+--|-+ timeseries-domain-ejb  
+--|-+ timeseries-webservice  
+  
+  
+### # Component Short-Description
+  
+- **timeseries-bundle**  
+=> packages the .jar-, .ejb- and .war-files of the microservice in a single deployable .ear-file  
+  
+- **timeseries-core-lib**  
+=> a raw java-library, containing the business logic  
+  
+- **timeseries-domain-api**  
+=> declares the API of the component for usage in the webservice or other microsevices  
+
+- **timeseries-domain-ejb**  
+=> contains the J2EE-Domain, providing repositories, services, etc. under usage of the core-lib  
+  
+- **timeseries-webservice**  
+=> declares the API for the web-frontend and other external software-systems  
 
 ***
 
