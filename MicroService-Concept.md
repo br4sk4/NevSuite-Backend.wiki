@@ -4,7 +4,7 @@
 
 This project covers a complete Maven build-pipeline for a microservice-achitecture, providing a simple framework for building a J2EE-Domain, inspired by the concepts of Domain-Driven-Design and Test-Driven-Development, and in extension a microservice for the management of timeseries-data, demonstrating my idea of modern backend development.
   
-![PipeLine - Summary](https://github.com/br4sk4/NevSuite-Backend-Microservices/blob/master/assets/BuildPipeline.png)
+![BuildPipeline - Summary](https://github.com/br4sk4/NevSuite-Backend-Microservices/blob/master/assets/BuildPipeline.png)
   
 ***
 
