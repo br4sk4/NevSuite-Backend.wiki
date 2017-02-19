@@ -1,3 +1,5 @@
+# # Introduction
+
 This project covers a complete Maven build-pipeline for a microservice-achitecture, providing a simple framework for building a J2EE-Domain, inspired by the concepts of Domain-Driven-Design and Test-Driven-Development, and in extension a microservice for the management of timeseries-data, demonstrating my idea of modern backend development.
 
 ***
@@ -49,7 +51,3 @@ Used frameworks/libraries are:
 
 RESTful-Webservice using JAX-RS und JAXB APIs.  
 The Webservice is the interface between the backend and on the other side the frontend or external software-systems. Via the REST-interface actions in the backend-domain can be triggered, getting the parameters to the DomainService by DataTransferObjects.
-
-***
-
-## # Timeseries-Core-Lib
